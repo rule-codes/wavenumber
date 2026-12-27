@@ -15,8 +15,8 @@ extension `Wavenumber Tests` {
     }
 
     @Suite struct `A wavenumber is an angular frequency over a velocity` {
-        @Test func `Its dimension balances`() {
-            #expect(Wavenumber.dimension == Frequency.Angular.dimension / Velocity.dimension)
+        @Test func `Its dimension balances`() throws {
+            #expect(try Wavenumber.dimension == Frequency.Angular.dimension / Velocity.dimension)
         }
 
         @Test func `An angular frequency over a velocity, and back`() {
